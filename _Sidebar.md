@@ -1,4 +1,4 @@
-dwa
-dwa
-da
-wda
+* dwa
+* daw
+* awd
+* awda
