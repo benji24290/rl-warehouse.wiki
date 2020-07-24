@@ -1,4 +1,0 @@
-* dwa
-* daw
-* awd
-* awda
